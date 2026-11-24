@@ -1,0 +1,11 @@
+{{ define "main" }}  
+  {{- $created := .Date | time.Format "2006-01-02" }}
+  {{- $modified := .Lastmod | time.Format "2006-01-02" }}
+  <aside class="toc">
+    <time datetime="{{ $created }}">{{ $created }}</time> | <time datetime="{{ $modified }}">{{ $modified }}</time><br/>{{ .Params.Author }}
+    {{ .TableOfContents }}
+  </aside>
+
+  {{ .Content }}
+  {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+{{ end }}

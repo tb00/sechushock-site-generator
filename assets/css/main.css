@@ -1,0 +1,67 @@
+@import "components/header.css";
+@import "components/footer.css";
+
+body {
+  color: #222;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  margin: 1rem auto;
+  max-width: 80%;
+}
+
+a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+aside {
+  width: 25%;
+  padding: 1rem;
+  margin-left: 0.5rem;
+  float: right;
+  box-shadow: inset 0 0 5px 0px rgba(0, 0, 0, 0.25);
+  color: #777;
+  /*font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;*/
+  background-color: #ffffff;
+}
+
+aside ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+aside ul ul {
+  padding-left: 1.5em;
+}
+
+aside li {
+  margin-top: 0.25em;
+}
+
+#TableOfContents>ul::before {
+  content: "[ Contents ]";
+  font-weight: bold;
+}
+
+main img {
+  width: 66%;
+  height: auto;
+}
+
+main div.highlight pre {
+ padding: 1rem !important;
+}
+
+main ul.section-tree li {
+  margin-top: 0.25em;
+}

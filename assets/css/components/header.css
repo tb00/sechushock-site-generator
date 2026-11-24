@@ -1,0 +1,50 @@
+header {
+  padding: 0.5rem;
+  background-color: #123456; /*fallback*/
+  background: linear-gradient(to right, #123456, #006699);
+  color: #fff;
+  font-size: 1.2em;
+}
+
+header nav {
+  margin: 0 auto;
+  display: flex;
+  /*align-items: center;*/
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.site-title {
+  font-weight: 750;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  header nav ul {
+    flex-direction: column;
+  }
+}
+
+header nav a { font-weight: 500; color: #fff; }
+
+.nav-search input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+header nav a[aria-current="true"] {
+  text-decoration: overline;
+}
+

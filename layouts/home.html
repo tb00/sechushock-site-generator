@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ .Content }}
+{{- if site.Params.recentArticlesOnHome }}
+  <h2>Noteworthy updates</h2>
+  {{ $pages := site.RegularPages }}
+  {{ range first 7 $pages.ByDate.Reverse }}
+    <article>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      in <a href="{{ .FirstSection.RelPermalink }}">{{ .FirstSection.LinkTitle }}</a> by <b>{{ .Params.Author }}</b> on
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time> | <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "Jan 2, 2006" }}</time>
+    </article>
+  {{ end }}
+{{- else }}
+  {{ range site.Sections }}
+    <section>
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ .Summary | replaceRE "(?is:<h1[^>]*>.*?</h1>)" "" | safeHTML }}
+      {{ partial "section-tree.html" . }}
+    </section>
+  {{ end }}
+{{- end }}
+{{ end }}

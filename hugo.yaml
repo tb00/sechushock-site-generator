@@ -1,0 +1,39 @@
+baseURL: https://sechushock.com/
+locale: en-us
+title: ¤ SecHuShock
+
+disableHugoGeneratorInject: true
+disablePathToLower: true
+pluralizeListTitles: false
+removePathAccents: false
+sectionPagesMenu: main
+
+outputs:
+  home: [HTML]
+  page: [HTML]
+  section: [HTML]
+
+disableKinds:
+  - rss
+  - sitemap
+  - taxonomy
+  - term
+
+# fall back to git metadata if Modified timestamp is missing
+frontmatter:
+  lastmod: ["Modified", ":git"]
+
+# highlight theme consistent with github
+markup:
+  highlight:
+    style: github
+
+# reference content outside of this folder structure (see prepare-content.sh)
+module:
+  mounts:
+    source: /tmp/content
+    target: content
+
+# show recent 7 articles or all sections on landing page
+params:
+  recentArticlesOnHome: true

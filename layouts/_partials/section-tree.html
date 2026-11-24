@@ -1,0 +1,12 @@
+<ul class="section-tree">
+{{- range .RegularPages }}
+  <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+{{- end }}
+
+{{- range .Sections }}
+  <li class="section-branch">
+    <strong><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></strong>
+     {{ partial "section-tree.html" . }}
+  </li>
+{{- end }}
+</ul>

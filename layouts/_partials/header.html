@@ -1,0 +1,10 @@
+
+  <nav id="main-nav">
+    <a href="{{ "/" | relURL }}" class="site-title">{{ site.Title }}</a>
+{{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+    <div class="nav-search">
+      <form action="{{ "/search/" | relURL }}" method="get">
+        <input type="search" name="q" placeholder="Search…" aria-label="Search">
+      </form>
+    </div>
+  </nav>
