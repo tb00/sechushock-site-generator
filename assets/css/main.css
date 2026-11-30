@@ -69,3 +69,18 @@ main div.highlight {
 main ul.section-tree li {
   margin-top: 0.25em;
 }
+
+main table {
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+
+main table tr:nth-child(2n) {
+  background-color: #eee;
+}
+
+main table td,th {
+  border: 1px solid #ddd;
+  padding: 0.25rem;
+}
+
