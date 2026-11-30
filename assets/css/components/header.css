@@ -7,6 +7,8 @@ header {
 }
 
 header nav {
+  background: url(static/icon_w.svg) left center / auto 100% no-repeat;
+  padding-left: 2em;
   margin: 0 auto;
   display: flex;
   /*align-items: center;*/
@@ -37,7 +39,7 @@ header nav ul {
 
 header nav a { font-weight: 500; color: #fff; }
 
-.nav-search input {
+input#q {
   border: 1px solid #ccc;
   border-radius: 4px;
   padding: 0.3rem 0.6rem;

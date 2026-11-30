@@ -62,6 +62,10 @@ main div.highlight pre {
  padding: 1rem !important;
 }
 
+main div.highlight {
+ overflow: scroll;
+}
+
 main ul.section-tree li {
   margin-top: 0.25em;
 }
