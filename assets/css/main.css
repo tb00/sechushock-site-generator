@@ -2,7 +2,6 @@
 @import "components/footer.css";
 
 body {
-  color: #222;
   font-family: sans-serif;
   margin: 0;
   padding: 0;
@@ -68,4 +67,11 @@ main div.highlight {
 
 main ul.section-tree li {
   margin-top: 0.25em;
+}
+
+@media (prefers-color-scheme: dark) {
+  aside {
+    color: #ffffff;
+    background-color: #131313;
+  }
 }

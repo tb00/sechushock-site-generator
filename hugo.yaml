@@ -23,7 +23,8 @@ disableKinds:
 # highlight theme consistent with github
 markup:
   highlight:
-    style: github
+    noClasses: false
+    # style: github - will be set during CCS build in layouts\_partials\head\css.html
 
 # reference content outside of this folder structure (see prepare-content.sh)
 module:
