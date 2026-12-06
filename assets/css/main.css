@@ -53,6 +53,10 @@ aside li {
   font-weight: bold;
 }
 
+main a:visited {
+  color: var(--visited);
+}
+
 main img {
   width: 66%;
   height: auto;
@@ -93,6 +97,7 @@ main table tr:nth-child(2n) {
     --text: #222;
     --secondary-fg: #777;
     --secondary-bg: #fff;
+    --visited: #550fbd;
   }
 }
 
@@ -104,6 +109,7 @@ main table tr:nth-child(2n) {
     --text: #fff;
     --secondary-fg: #fff;
     --secondary-bg: #131313;
+    --visited: #3f33c4;
     --pf-text: #e5e5e5;
     --pf-text-secondary: #a0a0a0;
     --pf-text-muted: #949494;
