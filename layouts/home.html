@@ -3,7 +3,7 @@
 {{- if site.Params.recentArticlesOnHome }}
   <h2>Noteworthy updates</h2>
   {{ $pages := site.RegularPages }}
-  {{ range first 7 $pages.ByDate.Reverse }}
+  {{ range first 7 $pages.ByLastmod.Reverse }}
     <article>
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
       in <a href="{{ .FirstSection.RelPermalink }}">{{ .FirstSection.LinkTitle }}</a> by <b>{{ .Params.Author }}</b> on
