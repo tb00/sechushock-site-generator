@@ -42,8 +42,6 @@ header nav a { font-weight: 500; color: #fff; }
 input#q {
   border: 1px solid #ccc;
   border-radius: 4px;
-  padding: 0.3rem 0.6rem;
-  font-size: 0.85rem;
 }
 
 header nav a[aria-current="true"] {

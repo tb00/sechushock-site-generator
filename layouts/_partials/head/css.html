@@ -29,32 +29,20 @@
 
 {{- with css.ChromaStyles $lightOpts | css.Build $buildOpts }}
   {{- if hugo.IsDevelopment }}
-<link rel="stylesheet"
-      href="{{ .RelPermalink }}"
-      media="(prefers-color-scheme: light)">
+  <link rel="stylesheet" href="{{ .RelPermalink }}" media="(prefers-color-scheme: light)">
   {{- else }}
     {{- with . | fingerprint }}
-<link rel="stylesheet"
-      href="{{ .RelPermalink }}"
-      integrity="{{ .Data.Integrity }}"
-      crossorigin="anonymous"
-      media="(prefers-color-scheme: light)">
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" media="(prefers-color-scheme: light)">
     {{- end }}
   {{- end }}
 {{- end }}
 
 {{- with css.ChromaStyles $darkOpts | css.Build $buildOpts }}
   {{- if hugo.IsDevelopment }}
-<link rel="stylesheet"
-      href="{{ .RelPermalink }}"
-      media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="{{ .RelPermalink }}" media="(prefers-color-scheme: dark)">
   {{- else }}
     {{- with . | fingerprint }}
-<link rel="stylesheet"
-      href="{{ .RelPermalink }}"
-      integrity="{{ .Data.Integrity }}"
-      crossorigin="anonymous"
-      media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" media="(prefers-color-scheme: dark)">
     {{- end }}
   {{- end }}
 {{- end }}
