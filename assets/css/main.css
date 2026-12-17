@@ -74,6 +74,12 @@ main ul.section-tree li {
   margin-top: 0.25em;
 }
 
+main ul.section-tree time {
+  float: right;
+  opacity: 0.5;
+  font-size: smaller;
+}
+
 main table {
   border-spacing: 0;
   border-collapse: collapse;
